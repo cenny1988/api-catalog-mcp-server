@@ -2,6 +2,8 @@
 
 Server MCP che trasforma il repo di governance di AWS API Gateway (un dominio per cartella, OpenAPI pubblica + raw con `x-amazon-apigateway-*`) in una fonte interrogabile dagli agent.
 
+📘 **Come lo usa il team (frontend / backend):** [docs/guida-utilizzo-team.md](docs/guida-utilizzo-team.md)
+
 ## Struttura repo attesa
 ```
 <API_REPO_PATH>/
