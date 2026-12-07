@@ -170,7 +170,10 @@ def main() -> None:
     if transport != "stdio":
         mcp.settings.host = os.environ.get("MCP_HOST", "0.0.0.0")
         mcp.settings.port = int(os.environ.get("MCP_PORT", "8000"))
-    mcp.run(transport=transport)  # "stdio" | "streamable-http"
+    try:
+        mcp.run(transport=transport)  # "stdio" | "streamable-http"
+    except KeyboardInterrupt:
+        pass
 
 
 if __name__ == "__main__":
