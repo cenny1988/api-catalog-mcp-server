@@ -11,4 +11,3 @@
 | 2026-12-13 | In `APP_MODE=dev` su host loopback, `MCP_AUTH_TOKEN` vuoto disabilita completamente l'autenticazione HTTP su `/mcp` | Impostare sempre `APP_MODE=prod` e `MCP_AUTH_TOKEN` (`>= 32` char) in ambienti condivisi |
 | 2026-12-13 | I dettagli di integrazione backend (`http_proxy`, VPC Link) non compaiono in `get_api_details` di default | Abilitare `CATALOG_EXPOSE_INTEGRATIONS=true` su `api-catalog-service` solo se necessario e consentito |
 | 2026-12-13 | Qualsiasi `print` su `stdout` corrompe il trasporto MCP `stdio` | Usare esclusivamente `_log(...)` su `sys.stderr` |
-| 2026-12-13 | Coesistenza di `docs/` (ADR storici e guida team) e `/doc` canonico | Aggiornare sempre i file canonici sotto `/doc` (controllati da `doc-gate.yml`); non aggiungere file non canonici sotto `/doc` |

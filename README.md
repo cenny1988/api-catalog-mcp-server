@@ -2,7 +2,7 @@
 
 Thin stateless **MCP Server** (`FastMCP`) che espone agli agenti AI (Claude, Cursor, Antigravity, LangGraph, Bedrock AgentCore, `agent-chat-workbench`) il catalogo e la governance API gestiti dal microservizio disaccoppiato [`api-catalog-service`](https://github.com/cenny1988/api-catalog-service).
 
-Non possiede storage né logica di parsing OpenAPI: delega tutte le query via HTTP a `CATALOG_SERVICE_URL` (vedi [ADR-0001](docs/adr/0001-catalog-service-mcp-split-and-federated-openapi.md)).
+Non possiede storage né logica di parsing OpenAPI: delega tutte le query via HTTP a `CATALOG_SERVICE_URL` (vedi [`doc/decisions.md`](doc/decisions.md) e [ADR-0001 su Notion](https://app.notion.com/p/4341247bcc57819bb88ff55365a5455e)).
 
 ## Variabili d'ambiente
 
