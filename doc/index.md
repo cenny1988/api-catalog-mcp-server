@@ -10,8 +10,7 @@ Adapter MCP stateless (`FastMCP`) che espone il catalogo API aziendale e i repor
   - `src/api_catalog_mcp_server/server.py` - factory `FastMCP`, ASGI wrapper (`MCPBearerAuthMiddleware`, `create_mcp_http_app`) ed entrypoint CLI `main`.
   - `src/api_catalog_mcp_server/client.py` - `CatalogServiceClient` (`httpx.Client` sync, validazione URL/segmenti, header least-privilege, mapping errori).
   - `tests/test_mcp_adapter.py` - test unitari/contratto su client, tool/resource/prompt MCP e auth HTTP.
-  - `docs/adr/` e `docs/guida-utilizzo-team.md` - ADR-0001 e guida d'uso per il team.
-  - `.github/workflows/doc-gate.yml` - gate CI bloccante sui file canonici `/doc`.
+  - `.github/workflows/doc-gate.yml` - gate CI bloccante sui file canonici `/doc` (e divieto cartella `docs/`).
 
 | File | Contenuto |
 |---|---|
