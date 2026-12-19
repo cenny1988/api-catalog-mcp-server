@@ -27,5 +27,5 @@
 ## CI/CD
 
 - `.github/workflows/doc-gate.yml`: job bloccante `doc-gate` su `pull_request` (`main`, `master`, `develop`, `release/*`), `push` (`main`, `master`, `release/*`, tag `v*`), `workflow_call` e `workflow_dispatch`. Verifica aggiornamento dei file canonici `/doc` e blocco file non canonici (bypass tracciato via label `skip-doc-check` o trailer `Docs-Impact: none - <motivo>`).
-- `.github/workflows/sync-notion.yml`: inoltra eventi PR e push verso `cenny1988/dev-hub-ops` (`sync-notion-tasks.yml`) tramite `secrets.DEV_HUB_DISPATCH_TOKEN`.
+- `.github/workflows/sync-notion.yml`: inoltra eventi PR e push verso `cenny1988/infra-dev-hub` (`sync-notion-tasks.yml`) tramite `secrets.DEV_HUB_DISPATCH_TOKEN`.
 - Attualmente non è presente un workflow CI dedicato per `pytest`/lint.
